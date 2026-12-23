@@ -1,0 +1,33 @@
+{
+ "n": 3995,
+ "name": "Family Money Planner",
+ "function": "financial planner for family money education with adjustable goals, deadlines and priorities",
+ "palette": "#e879f9",
+ "layout": "grid",
+ "port": 39950,
+ "defaults": [
+  6000.0,
+  600.0,
+  300.0,
+  18.0
+ ],
+ "result": [
+  5400.0,
+  300.0,
+  6000.0,
+  10.0
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 10 H88 V106 L78 98 L68 106 L58 98 L48 106 L38 98 L32 104Z\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M44 34 H76 M44 52 H76 M44 70 H64\" stroke=\"#e879f9\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
